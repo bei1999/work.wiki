@@ -1,6 +1,8 @@
 # 项目改进
 
-首先是代码的命名规范，以及一些基础类的封装，下面是对用到的框架的预估
+# 代码的命名规范
+http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
+# 框架整理
 * 网络层 Retrofit +RxJava
 *  数据存储  orm数据库
 * 项目架构 MVP
@@ -8,7 +10,7 @@
 * 统计 可考虑Google Analytics
 * 消息推送 gcm＋小米
 * 多渠道打包
-* 自动构建等
+* 自动构建等 
 
 
 # 功能改进
