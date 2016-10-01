@@ -10,6 +10,7 @@ http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
 * 5个pager 的网络框架替换，逻辑重构
 * 缓存策略的调整，db
 * ui资源的整理（精简size）
+* 业务相同的模块的代码的复用
 * 全部二级页面的梳理与重构
 * activity 启动模式整理
 * listview 替换recyclerview
