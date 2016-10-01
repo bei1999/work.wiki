@@ -14,4 +14,4 @@ http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
 * listview 替换recyclerview
 * ui组件的封装与替换，如轮播控件
 * 多渠道打包 gradle （已完成）
-* 自动构建 自动打包apk
+* 自动构建 打包apk
