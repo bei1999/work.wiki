@@ -1,9 +1,9 @@
 # 项目改进
 
-## 代码的命名规范
+## 代码的命名规范 google java style
 http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
 ## 框架整理
-* 项目架构 MVP 参考google java style
+* 项目架构 MVP 参考google mvp demo
 * 网络层 Retrofit +RxJava（已加入）
 * 数据存储  orm数据库 greendao3（已加入）
 * 首页pager 替换fragment
