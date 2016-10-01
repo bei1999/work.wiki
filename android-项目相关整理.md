@@ -11,6 +11,7 @@ http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
 * 缓存策略的调整，db
 * ui资源的整理（精简size）
 * 全部二级页面的梳理与重构
+* activity 启动模式整理
 * listview 替换recyclerview
 * ui组件的封装与替换，如轮播控件
 * 多渠道打包 gradle （已完成）
