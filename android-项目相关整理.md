@@ -1,7 +1,9 @@
 # 项目改进
 
-## 代码的命名规范 google java style
-http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
+**[Google Java编程风格指南]**
+
+**[安卓开发规范(updating)]**
+
 ## 框架整理
 * 项目架构 MVP 参考google mvp demo
 * 网络层 Retrofit +RxJava（已加入）
@@ -17,3 +19,8 @@ http://www.blogjava.net/zh-weir/archive/2014/02/08/409608.html
 * ui组件的封装与替换，如轮播控件
 * 多渠道打包 gradle （已完成）
 * 自动构建 打包apk
+
+
+
+[安卓开发规范(updating)]: https://github.com/square/retrofit
+[Google Java编程风格指南]: http://www.hawstein.com/posts/google-java-style.html
