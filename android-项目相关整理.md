@@ -22,5 +22,5 @@
 
 
 
-[安卓开发规范(updating)]: https://github.com/square/retrofit
+[安卓开发规范(updating)]: https://github.com/bei1999/work/wiki/安卓开发规范(updating)
 [Google Java编程风格指南]: http://www.hawstein.com/posts/google-java-style.html
