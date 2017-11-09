@@ -1,8 +1,9 @@
 # 改进
-jwplayer 播放器替换
-app 安装包减小size
-app性能优化
-内部统计系统android sdk 开发
+
+* jwplayer 播放器替换
+* app 安装包减小size
+* app性能优化
+* 内部统计系统android sdk 开发
 
 # 意义
 1. jwplayer在实际开发过程中一直存在一些问题，解决与沟通反馈都比较慢，在时间和项目稳定情况下，经过调研市面上的一些直播app的使用，可以尝试进行对b站开源的ijkplayer进行二次开发与维护。
