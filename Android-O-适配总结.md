@@ -9,44 +9,30 @@ Android 8.0 是全新版本，它优化了电源及性能，并提供了多种�
 
 ## 针对 Android 8.0 开发应用
 ### 更新构建配置
-
-`android {`
-
-  `compileSdkVersion 'android-O'`
-
-  `buildToolsVersion '26.0.0-rc2'`
-
-  `defaultConfig {`
-
+```
+android {
+   compileSdkVersion 'android-O'
+   buildToolsVersion '26.0.0-rc2'
+   defaultConfig {
     targetSdkVersion 'O'
+  }
+  ...
+}
 
-  `}`
+dependencies {
+  compile 'com.android.support:appcompat-v7:26.0.0-beta1'
 
-  `...`
+}
 
-`}`
+// REQUIRED: Google's new Maven repo is required for the latest
+// support library that is compatible with Android 8.0
 
-`dependencies {`
-
-  `compile 'com.android.support:appcompat-v7:26.0.0-beta1'`
-
-`}`
-
-`// REQUIRED: Google's new Maven repo is required for the latest`
-
-`// support library that is compatible with Android 8.0`
-
-`repositories {`
-
+repositories {
     maven {
-
         url 'https://maven.google.com'
-
     }
-
-`}`
-
-
+}
+```
 ### 从清单文件中移除广播接收器
  由于 Android 8.0 引入了新的广播接收器限制，因此您应该移除所有为隐式广播 Intent 注册的广播接收器。将它们留在原位并不会在构建时或运行时令应用失效，但当应用运行在 Android 8.0 上时它们不起任何作用。
 
