@@ -9,7 +9,7 @@ JitPack是一个自定义的Maven仓库。
 ## 配置
 
 项目根目录build.gradle
-
+```
 buildscript {
 
     repositories {
@@ -36,44 +36,39 @@ allprojects {
 
 }
 
+```
 library 包build.gradle 添加如下：
 
-`apply plugin: 'com.github.dcendents.android-maven'`
-
+```
+apply plugin: 'com.github.dcendents.android-maven'
 // Your Group
-
-`group='com.github.bei1999'`
+group='com.github.bei1999'
+```
 
 进入 https://jitpack.io，输入github 仓库地址生成库链接
 
-![](http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-11-22%20下午5.00.07.png)
+<img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-11-22%20下午5.00.07.png" width="600"/>
 
 生成如下：
 
-![](http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-11-22%20下午5.00.31.png)
+<img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-11-22%20下午5.00.31.png" width="600"/>
 
 ## 使用
-
-`allprojects {`
-
- `repositories {`
-
+```
+allprojects {
+ repositories {
     jcenter()
-
     maven { url "https://jitpack.io" }
-
- `}`
-
-`}`
-
+ }
+}
+```
 加入项目依赖
 
-`dependencies {`
-
+```
+dependencies {
     compile 'com.github.bei1999:CommonUtils:1.0.1'
-
-`}`
-
+}
+```
 [完整示例](https://github.com/bei1999/CommonUtils.git)
 
 [JitPack地址](https://jitpack.io)
