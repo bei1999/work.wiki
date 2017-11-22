@@ -9,7 +9,8 @@ JitPack是一个自定义的Maven仓库。
 ## 配置
 
 项目根目录build.gradle
-```
+
+```xml
 buildscript {
 
     repositories {
@@ -39,7 +40,7 @@ allprojects {
 ```
 library 包build.gradle 添加如下：
 
-```
+```xml
 apply plugin: 'com.github.dcendents.android-maven'
 // Your Group
 group='com.github.bei1999'
@@ -54,7 +55,7 @@ group='com.github.bei1999'
 <img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-11-22%20下午5.00.31.png" width="600"/>
 
 ## 使用
-```
+```xml
 allprojects {
  repositories {
     jcenter()
@@ -64,7 +65,7 @@ allprojects {
 ```
 加入项目依赖
 
-```
+```xml
 dependencies {
     compile 'com.github.bei1999:CommonUtils:1.0.1'
 }
