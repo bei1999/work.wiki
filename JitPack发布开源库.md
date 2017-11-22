@@ -75,5 +75,6 @@ library 包build.gradle 添加如下：
 `}`
 
 [完整示例](https://github.com/bei1999/CommonUtils.git)
+
 [JitPack地址](https://jitpack.io)
 
