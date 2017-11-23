@@ -1,14 +1,16 @@
 
 ## 概念区别
 
-单位	含义
-dip	device independent pixels(设备独立像素). 不同设备有不同的显示效果,这个和设备硬件有关，一般我们为了支持WVGA、HVGA和QVGA 推荐使用这个，不依赖像素。
-dp	同上，和dip一样。
-px	pixels(像素). 不同设备显示效果相同，一般我们HVGA代表320x480像素。
-sp	scaled pixels(放大像素). 主要用于字体显示best for textsize。
-pt	point，是一个标准的长度单位，1pt＝1/72英寸，用于印刷业，非常简单易用。
-in	（英寸）：长度单位。
-mm	（毫米）：长度单位。
+| 单位                     | 说明                                   |
+| :--------------------- | ------------------------------------ |
+| dip               | 一个基于density的抽象单位，如果一个160dpi的屏幕，1dp=1px，不依赖像素 |
+| dp       | 同上，和dip一样      |
+| px                | pixels(像素). 不同设备显示效果相同，一般我们HVGA代表320x480像素                  |
+| sp                | scaled pixels(放大像素). 主要用于字体显示best for textsize。                           |
+| pt                | point，是一个标准的长度单位，1pt＝1/72英寸，用于印刷业，非常简单易用。                           |
+| in                | （英寸）：长度单位。                           |
+| mm                |（毫米）：长度单位。                           |
+
 
 ## 单位转换
 ```java
@@ -73,4 +75,3 @@ public class DisplayUtil {
 	}
 }
 ```
-
