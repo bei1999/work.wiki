@@ -200,6 +200,8 @@ public class PieChartView extends View {
     }
 }
 ```
+运行截屏
 
+<img src="http://o8ra1yomr.bkt.clouddn.com/piechart.png" width="400"/>
 
 
