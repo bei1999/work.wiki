@@ -13,7 +13,7 @@ import android.support.annotation.NonNull;
 
 /**
  * author : lzb
- * e-mail : lizhanbei@cgtn.com
+ * e-mail : 
  * time   : 2017/11/24
  * desc   :
  * version: 1.0
@@ -92,7 +92,7 @@ import java.util.List;
 
 /**
  * author : lzb
- * e-mail : lizhanbei@cgtn.com
+ * e-mail : 
  * time   : 2017/11/24
  * desc   : 统计饼状图
  * version: 1.0
