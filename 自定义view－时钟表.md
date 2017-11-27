@@ -147,4 +147,6 @@ public class ClockView extends View {
 }
 ```
 
-效果如下：
+运行截屏
+
+<img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-11-27%20下午6.25.34.png" width="400"/>
