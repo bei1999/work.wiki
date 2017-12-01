@@ -31,3 +31,8 @@ $ adb install -r  arcore-preview.apk
 
 ## 总结
 上面是在Android Studio中简单的尝试了下OpenGL下的ARCore 开发过程，可以使用ARCore with Unity 和 ARCore with Unreal。鉴于大部分ARCore开发都依赖于Unity 3d ，并且Unity 3d 的跨平台做的很好，一次编码可以导出多个平台（pc，android ，ios等）后面有时间的话会学习下Unity 3d 相关的开发工作。
+
+## 参考
+[ARCore API ](https://developers.google.com/ar/discover/)
+
+[Samsung Galaxy S8 MODELS AND SPECS](http://www.phonemore.com/samsung-galaxy-s8/models/764)
