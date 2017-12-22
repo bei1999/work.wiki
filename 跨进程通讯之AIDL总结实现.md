@@ -285,4 +285,4 @@ public class DownloadTestActivity extends Activity {
 }
 ```
 ## 总结
-从上面的例子可以看出，服务端与客户端以及接口的定义运用了代理模式，利用android 的binder 封装的aidl ，用户并不关系底层的Binder Driver 等的复杂实现，自动化生成AIDL接口文件，用户修改对应的需要通讯的函数方法，在service 连接获取binder修改成通过aidl ,而aidl 再去调用具体的binder 操作，很大程度上简化了android 的跨进城实现难度。
+从上面的例子可以看出，服务端与客户端以及接口的定义运用了代理模式，利用android 的binder 封装的aidl ，用户并不关系底层的Binder Driver 等的复杂实现，自动化生成AIDL接口文件，用户修改对应的需要通讯的函数方法，在service 连接获取binder修改成通过aidl ,而aidl 再去调用具体的binder 操作，很大程度上简化了android 的跨进程实现难度。
