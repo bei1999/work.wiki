@@ -287,6 +287,7 @@ public class FlowLayoutActivity extends Activity {
 </LinearLayout>
 ```
 运行截屏
+
 <img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-12-29%20下午5.33.33.png" width=“400”/>
 
 ## 遇到的问题
