@@ -286,6 +286,9 @@ public class FlowLayoutActivity extends Activity {
 
 </LinearLayout>
 ```
+运行截屏
+<img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202017-12-29%20下午5.33.33.png" width=“400”/>
+
 ## 遇到的问题
 1. onMeasure方法中如果不实现 measureChild()方法屏幕不会显示任何东西
 2. onMeasure 测量模式EXACTLY对应match_parent 或具体值 而AT_MOST对应wrap_content
