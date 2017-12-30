@@ -294,6 +294,7 @@ public class FlowLayoutActivity extends Activity {
 1. onMeasure方法中如果不实现 measureChild()方法屏幕不会显示任何东西
 2. onMeasure 测量模式EXACTLY对应match_parent 或具体值 而AT_MOST对应wrap_content
 3. MarginLayoutParams的获得需要重写generateLayoutParams（）方法，传入具体的MarginLayoutParams，否则向下转型不安全运行报转型异常
+
 java.lang.ClassCastException: android.view.ViewGroup$LayoutParams cannot be cast to android.view.ViewGroup$MarginLayoutParams
 
 4. 换行的处理需要一行一行处理，如果统一处理会发现距离左边距并不是无限变大，换行又要从头开始。
