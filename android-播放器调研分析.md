@@ -61,9 +61,15 @@ JiaoZiVideoPlayer 属于个人开发者项目，中文名节操视频播放器�
 
 ## 参考
 [CPU架构](https://baike.baidu.com/item/%E5%A4%84%E7%90%86%E5%99%A8%E6%9E%B6%E6%9E%84/8535061?fr=aladdin)
+
 [FFmpeg官网](http://ffmpeg.org/)
+
 [Vitamio官网](http://vitamio.org)
+
 [VLC的android 集成项目地址](https://code.videolan.org/videolan/vlc-android)
+
 [ijkplayer的github地址](https://github.com/Bilibili/ijkplayer)
+
 [节操视频播放器地址](https://github.com/lipangit/JiaoZiVideoPlayer)
+
 [GSYVideoPlayer github地址](https://github.com/CarGuo/GSYVideoPlayer)
