@@ -4,6 +4,8 @@
 ## 编译
 按照github 上的介绍逐步执行脚本就ok了，导入as最后的结构如下：
 
+<img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202018-01-12%20下午5.30.22.png" width="400"/>
+
 
 ## 工程分析
 在demo中发现了下面的调用播放器的代码
