@@ -632,3 +632,7 @@ ijkplayer-exo和ijkplayer-java两个类库，分别代表两个不同的播放�
 
 ijkplayer-java的底层JNI基于ffplay。ijkplayer通过实现了消息队列进行了消息的处理工作。
 
+## 参考
+
+[ijkplayer github地址](https://github.com/Bilibili/ijkplayer)
+
