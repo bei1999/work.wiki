@@ -616,6 +616,9 @@ ffplay 如何返回给java层消息处理呢，ijkplayer代码说明了一切
         }
     }
 ```
+如下图：
+
+<img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202018-01-12%20下午5.42.39.png" width="400"/>
 
 ## 分析
 通过上面的代码 分析播放器的start（），pause（）方法，可以看出这个调用流程为
