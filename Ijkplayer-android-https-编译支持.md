@@ -81,6 +81,18 @@ cd ..
 
 <img src="http://o8ra1yomr.bkt.clouddn.com/屏幕快照%202018-01-17%20上午10.26.29.png" width="400"/>
 
+## 问题汇总
+1. make NDK standalone toolchain
 
+   解决: 使用旧版本ndk r14
+
+2. make: *** No rule to make target`/sources//android/cpufeatures/cpu-features.c',needed by `obj/local/armeabi/objs-debug/cpu-features.o
+
+   解决: 删除输出文件夹“obj” 重新build
+
+## 文献
+[NDK 官网下载链接](https://developer.android.com/ndk/downloads/index.html)
+
+[Bilibili ijkplayer](https://github.com/Bilibili/ijkplayer)
 
 
